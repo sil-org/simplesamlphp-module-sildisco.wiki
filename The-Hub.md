@@ -1,5 +1,5 @@
 ## The hub
-The hub will need its certs, config.php and authsources.php files as a normal simplesamlphp installation. 
+The hub will need its certs, config.php and authsources.php files as a normal simplesamlphp installation. Examples of these can be found in the `./development/hub` folder.
 
 Other files it will need are as follows ...
 * The files in the `./lib` folder will need to go into `/data/vendor/simplesamlphp/simplesamlphp/modules/sildisco/lib`
