@@ -15,4 +15,9 @@ Three SP's, a hub (a combined IdP and SP) and two IdP's get spun up by docker-co
 The ./development folder holds various files needed by these six containers.  It's the ssp-hub.local container which is the focus and serves as the simplesamlphp hub.
 
 ## The hub
+Of course the hub will need its certs, config and metadata files as a normal simplesamlphp installation. Other files it will need are as follows ...
+* The files in the lib folder will need to go into /data/vendor/simplesamlphp/simplesamlphp/modules/sildisco/lib
+* The files in the www folder will need to go into /data/vendor/simplesamlphp/simplesamlphp/modules/sildisco/www
+* The sspoverrides/www_saml2_idp/SSOService.php file will need overwrite the same file in /data/vendor/simplesamlphp/simplesamlphp/www/saml2/idp/
+
 
