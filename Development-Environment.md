@@ -6,3 +6,5 @@ Three SP's, a hub (a combined IdP and SP) and two IdP's get spun up by docker-co
 * ssp-hub.local
 * ssp-hub-idp.local  # to be used with port 8085
 * ssp-hub-idp2.local  # to be used with port 8086
+
+The ./development folder holds various files needed by these six containers.  It's the ssp-hub.local container which is the focus and serves as the simplesamlphp hub.
