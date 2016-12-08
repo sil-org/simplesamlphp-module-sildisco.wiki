@@ -14,4 +14,4 @@ The ./development folder holds various files needed by these six containers.  It
 * `ssp-hub-sp2.local` should only be able to see and authenticate through `ssp-hub-idp2.local`
 * `ssp-hub-sp3.local` should only be able to see and authenticate through `ssp-hub-idp.local`
 
-If there is a session authenticated through one of the IdP's that is not allowed for a certain SP, then the hub should force that SP to authenticate against the right IdP.
+If a session authenticated through one of the IdP's that is not permitted for a certain SP, then the hub should force that SP to re-authenticate against the right IdP.
