@@ -8,3 +8,10 @@ Three SP's, a hub (a combined IdP and SP) and two IdP's get spun up by docker-co
 * ssp-hub-idp2.local  # to be used with port 8086
 
 The ./development folder holds various files needed by these six containers.  It's the ssp-hub.local container which is the focus and serves as the simplesamlphp hub.
+
+### Who should see what?
+* `ssp-hub-sp.local` should be able to see and authenticate through both `ssp-hub-idp.local` and `ssp-hub-idp2.local`
+* `ssp-hub-sp2.local` should only be able to see and authenticate through `ssp-hub-idp2.local`
+* `ssp-hub-sp3.local` should only be able to see and authenticate through `ssp-hub-idp.local`
+
+If there is a session authenticated through one of the IdP's that is not allowed for a certain SP, then the hub should force that SP to authenticate against the right IdP.
