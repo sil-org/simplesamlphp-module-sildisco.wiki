@@ -6,7 +6,7 @@ Copies (rather than replaces) attributes according to an attribute map.
 
 ### TagGroup.php
 
-Grabs the values of the urn:oid:2.5.4.31 (member of) attribute and prepends them with `idp|<the_idp's_name>|`.
+Grabs the values of the `urn:oid:2.5.4.31` (member of) attribute and prepends them with `idp|<the_idp's_name>|`.
 
 ### TrackIdps.php
 
