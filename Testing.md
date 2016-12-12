@@ -15,7 +15,6 @@
 
 ### Ensure second SP is forced to authenticate
 * Browse to http://ssp-hub-sp2.local:8082/module.php/core/authenticate.php?as=ssp-hub
-* Click on ssp-hub
 * This should redirect to http://ssp-hub-idp2.local:8086/module.php/core/loginuserpass.php?AuthState=...
 * Login as admin using "b" as the password.
 * This should get you to http://ssp-hub-sp2.local:8082/module.php/core/authenticate.php?as=ssp-hub and show your saml attributes.
