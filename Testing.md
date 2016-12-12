@@ -1,5 +1,6 @@
 ## Main SP authenticates through Main Idp. Third SP is also authenticated. Second SP must re-authenticate.
 ### Ensure main SP goes to discovery page and can login through the main IdP
+* Kill all your cookies for ssp\*
 * Browse to http://ssp-hub-sp.local:8081/module.php/core/authenticate.php
 * Click on ssp-hub
 * This should redirect to http://ssp-hub.local/module.php/sildisco/disco.php?entityID=ssp-hub.local&...
