@@ -14,9 +14,13 @@ The idp's name value is taken from the saml20-idp-remote.php file.  In particula
 Grabs the value of the saml:sp:NameID and appends `@<IDPNamespace>` to it.
 The IdP's metadata needs to include an `'IDPNamespace'` entry with a string value that is alphanumeric with hyphens and underscores.
 
-In order for this to work, the SP needs to include a line in its authsources.php file in the IdP's entry ...
+In order for this to work, the SP needs to include a line in its authsources.php file in the Hub's entry ...
 
 ` 'NameIDPolicy' => "urn:oasis:names:tc:SAML:2.0:nameid-format:persistent",`
+
+In addition, the IDP's sp-remote metadata stanza for the Hub needs to include ...
+
+` 'NameIDFormat' => 'urn:oasis:names:tc:SAML:2.0:nameid-format:persistent',`
 
 ### TrackIdps.php
 
