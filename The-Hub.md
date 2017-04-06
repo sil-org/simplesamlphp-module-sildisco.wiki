@@ -13,7 +13,3 @@ In order for forced re-authentication to be limited only to situations which war
 >  [
 >     'class' =>'sildisco:TrackIdps',
 >  ]
-
-Also, in order to make use of the sildisco module's features, you will want to include the following entry in that file ...
-
-`'SingleSignOnService' => '/module.php/sildisco/idp/SSOService.php',`
