@@ -1,3 +1,16 @@
+# Automated Testing
+This is done through codeception acceptance tests in conjunction with a phantomjs container (headless).
+Once your containers are up, in your VM run ...
+`run --rm browser_test /data/codecept run`
+Or, if you need to run just one of the tests, run ...
+`run --rm browser_test /data/codecept run tests/acceptance/<the name of the Cept.php file>`
+
+If a test fails, then the logouts at the end of the test will not have run.  Because of that, you will need to restart your phantomjs container to kill the sessions before trying to run the test again.  `docker-compose restart phantomjs`
+
+The tests are found in .../development/codeception/tests/acceptance.  They are similar to the manual tests listed below.
+
+
+# Manual Testing
 ## Main SP authenticates through Main Idp. Third SP is also authenticated. Second SP must re-authenticate.
 ### Ensure main SP goes to discovery page and can login through the main IdP
 * Kill all your cookies for ssp\*
