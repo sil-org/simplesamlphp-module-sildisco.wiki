@@ -1,8 +1,10 @@
 # Automated Testing
 This is done through codeception acceptance tests in conjunction with a phantomjs container (headless).
+
 Once your containers are up, in your VM run ...
 
 `run --rm browser_test /data/codecept run`
+
 Or, if you need to run just one of the tests, run ...
 
 `run --rm browser_test /data/codecept run tests/acceptance/<the name of the Cept.php file>`
