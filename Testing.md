@@ -3,11 +3,11 @@ This is done through codeception acceptance tests in conjunction with a phantomj
 
 Once your containers are up, in your VM run ...
 
-`run --rm browser_test /data/codecept run`
+`> docker-compose run --rm browser_test /data/codecept run`
 
 Or, if you need to run just one of the tests, run ...
 
-`run --rm browser_test /data/codecept run tests/acceptance/<the name of the Cept.php file>`
+`> docker-compose run --rm browser_test /data/codecept run tests/acceptance/<the name of the Cept.php file>`
 
 If a test fails, then the logouts at the end of the test will not have run.  Because of that, you will need to restart your phantomjs container to kill the sessions before trying to run the test again.  `docker-compose restart phantomjs`
 
