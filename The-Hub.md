@@ -34,3 +34,8 @@ In order to limit access to an IdP to only certain SP's, add an `'SPList'` array
 
 ###### excludeByDefault
 If you want to require SP's to list a certain IdP in their IDPList entry in order to be able to access it, add `excludeByDefault => true` to that IdP's metadata.
+
+### Forced IdP discovery
+The `.../lib/IdP/SAML2.php` file ensures that if an SP is allowed to access more than one IdP, then the user will be forced back to the IdP discovery page, even if they are already authenticated through one of those IdP's.
+
+The reason for this is to ensure that the user has a chance to decide which of their identities is used for that SP.
