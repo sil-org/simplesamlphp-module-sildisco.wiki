@@ -16,23 +16,23 @@ In order for forced re-authentication to be limited only to situations which war
 
 #### IDP Remote metadata
 
-###### IDPNamespace
+##### IDPNamespace
 Each metadata stanza should include an `IDPNamespace` entry that includes no special characters.  This is intended for namespacing the `NameId` value in the Auth Proc `AddIdp2NameId.php`.
 It is also used by the `TagGroup.php` Auth Proc to convert group names into the form ...
 
 `idp|<IDPNamespace>|<group name>`.
 
-###### betaEnabled
+##### betaEnabled
 An optional metadata entry is `betaEnabled`.  
 This will allow the IdP to be marked as `'enable' => true` when the user has a certain cookie ('beta_tester') that they would get from visiting `hub_domain/module.php/sildisco/betatest.php`.  
 The user would need to manually remove that cookie to be free of this effect.
 
 Sildisco does not otherwise deal with looking at the `'enable'` value.  However, a theme for idp discovery may (e.g. simplesamlphp-module-material).
 
-###### SPList
+##### SPList
 In order to limit access to an IdP to only certain SP's, add an `'SPList'` array entry to the metadata for the IdP.  The values of this array should match the `entity_id` values from the `sp-remote.php` metadata.
 
-###### excludeByDefault
+##### excludeByDefault
 If you want to require SP's to list a certain IdP in their IDPList entry in order to be able to access it, add `excludeByDefault => true` to that IdP's metadata.
 
 ### Forced IdP discovery
