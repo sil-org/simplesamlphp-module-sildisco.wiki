@@ -4,5 +4,3 @@ It relies on ...
 * [ssp-base](https://github.com/silinternational/ssp-base) and
 * some utilities found in [ssp-utilities](https://github.com/silinternational/ssp-utilities).
 
-
-TODO: Describe the beta-enabled functionality
