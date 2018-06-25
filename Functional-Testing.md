@@ -11,9 +11,9 @@ Or, if you need to run just one of the tests, run ...
 
 If a test fails, then the logouts at the end of the test will not have run.  Because of that, you will need to restart your phantomjs container to kill the sessions before trying to run the test again.  `docker-compose restart phantomjs`
 
-
 The tests are found in .../development/codeception/tests/acceptance.  They are similar to the manual tests listed below.
 
+(Remember, output for failed tests can be found in the container's /data/tests/_output foldcer)
 
 # Manual Testing
 ## Main SP authenticates through Main Idp. Third SP is also authenticated. Second SP must re-authenticate.
