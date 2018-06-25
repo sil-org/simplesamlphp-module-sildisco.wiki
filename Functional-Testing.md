@@ -13,7 +13,7 @@ If a test fails, then the logouts at the end of the test will not have run.  Bec
 
 The tests are found in .../development/codeception/tests/acceptance.  They are similar to the manual tests listed below.
 
-(Remember, output for failed tests can be found in the container's /data/tests/_output foldcer)
+(Remember, output for failed tests can be found in the container's /data/tests/_output folder)
 
 # Manual Testing
 ## Main SP authenticates through Main Idp. Third SP is also authenticated. Second SP must re-authenticate.
