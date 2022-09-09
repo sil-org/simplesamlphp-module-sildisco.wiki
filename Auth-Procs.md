@@ -25,3 +25,16 @@ In addition, the IDP's sp-remote metadata stanza for the Hub needs to include ..
 ### TrackIdps.php
 
 Creates and/or appends to a session value ("sildisco:authentication", "authenticated_idps") the **entity id** of the latest **IdP** to be used for authentication.
+
+### LogUser.php
+
+Logs information about each successful login to an AWS Dynamodb table.
+```
+            97 => [
+                'class' =>'sildisco:LogUser',
+                'DynamoRegion' => 'us-east-1',
+                'DynamoLogTable' => 'sildisco_prod_user-log',
+            ],
+```
+ The following config is not needed on AWS, but it is needed locally
+   'DynamoEndpoint' ex. http://dynamo:8000
