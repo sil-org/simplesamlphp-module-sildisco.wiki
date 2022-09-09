@@ -28,7 +28,7 @@ Creates and/or appends to a session value ("sildisco:authentication", "authentic
 
 ### LogUser.php
 
-Logs information (IdP, SP, time) about each successful login to an AWS Dynamodb table.
+Logs information (common name, eduPrincipalPersonalName, employee number, IdP, SP, time) about each successful login to an AWS Dynamodb table.
 ```
             97 => [
                 'class' =>'sildisco:LogUser',
