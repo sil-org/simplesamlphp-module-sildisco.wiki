@@ -119,7 +119,7 @@ The tests are found in .../development/codeception/tests/acceptance.  They are s
 * This should get you to http://ssp-sp2.local:8082/module.php/core/authenticate.php?as=ssp-hub and show your saml attributes (but there are none).
 
 ### Ensure main SP goes to discovery page and must authenticate when choosing the main Idp
-* Browse to http://ssp-sp.local:8081/module.php/core/authenticate.php
+* Browse to http://ssp-sp1.local:8081/module.php/core/authenticate.php
 * Click on ssp-hub
 * This should redirect to http://ssp-hub.local/module.php/sildisco/disco.php?entityID=ssp-hub.local&...
 * Select IdP 1
